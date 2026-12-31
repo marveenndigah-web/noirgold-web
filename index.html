@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initisl-scale=1.0" />
+        <title>NoirGold - Crafted for Bold Ideas</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+<body>
+
+ <!-- Navigation -->
+  <header class="navbar">
+    <a href="#home" class="logo">
+        <svg class="logo-mark" width="32" height="32" viewbox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="#facc15" />
+            <path d="M9 23V9L16 19L23 9V23" stroke="#0a0a0a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div class="logo-text">
+            <span class="logo-name">Noir</span>Gold</span></span>
+            <span class="brand-slogan">Crafted for Bold Ideas</span>
+        </div>
+    </a>
+
+    <button class="menu-toggled" id="menuToggle" aria-label="Toggle Menu">
+        ☰
+    </button>
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Service</a>
+        <a href="#projects">Projects</a>
+        <a href="#team">Team</a>
+        <a href="#contact" class="btn-nav">Contact</a>
+        </nav>
+  </header>   
+
+  <!-- Hero Section -->
+   <section id="home" class="hero">
+    <div class="hero-content">
+        <span class="badge">Crafted for Bold Ideas</span>
+        <h1>Building sleek digital experiences that <span>stand out</span></h1>
+        <p>
+            A clean, responsive website built with pure HTML, CSS, and JavaScript-easy to navigate,fast to load, and ready to ru straight from VS Code.
+        </p>
+        <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Work</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <img
+        src="hero-brand.jpg.jpg"
+        alt="NoirGold abstract dark and gold visual"
+        class="hero-img"
+        />
+    </div>
+   </section>
+
+   <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="section-header">
+            <h2>What we <span>Do</span></h2>
+            <p>Simple, focused solutions designed for clarity and speed.</p>    
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Clean, modern interfaces with smooth navigation and strong visual hierarchy.</p>
+                </div>
+                <div class="card">
+                    <h3>Front-End Dev</h3>
+                    <p>Responsive layout builth with HTML, CSS, and JavaScript that work on every screen.</p>
+            </div>
+            <div class="card">
+                <h3>Performance</h3>
+                <p>lightweight code with zero bloat so pages open instantly anywhere.</p>
+        </div>
+        </div>
+        </section>
+
+        <!-- Projects Section -->
+         <section id="projects" class="section">
+            <div class="section-header">
+                <h2>Featured<span>Projects</span></h2>
+                <p>Filter through recent work by category.</p>
+            </div>
+
+            <div class="filter-bar">    
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web-design">Web</button>
+                <button class="filter-btn" data-filter="ui">UI</button>
+             </div>
+
+             <div class="grid" id="projectGrid">
+                <div class="card projects-card" data-category="web">
+                  <span class="tag">Web</span> 
+                  <h3>Portfolio Hub</h3>
+                  <p>A crisp personal showcase with smooth scrolling and dark aesthetics.</p> 
+                </div>
+                <div class="card projects-card" data-category="ui">
+                  <span class="tag">UI Design</span> 
+                  <h3>Storefront Concept</h3>
+                  <p>Modern products catalog layout with bold accents and clear CTAs.</p>
+             </div>
+             <div class="card projects-card" data-category="web">
+                  <span class="tag">Web</span> 
+                  <h3>Business Landing Page</h3>
+                  <p>High-contrast landing page built for fast navigation and mobile clarity.</p>
+                </div>
+            </div>
+         </section>
+
+         <!-- Team Section -->
+         <section id="team" class="section">
+    <div class="section-header">
+      <h2>Meet the <span>Team</span></h2>
+      <p>The people behind NoirGold's clean design and reliable builds.</p>
+    </div>
+
+    <div class="grid">
+      <!-- Card 1: Alex Rivera -->
+      <div class="card team-card">
+        <img
+          src="staff-1.jpg.jpg"
+          alt="Alex Rivera - Creative Director"
+          class="staff-img"
+        />
+        <h3>Alex Rivera</h3>
+        <span class="tag">Creative Director</span>
+        <p>Leads brand identity, visual direction, and sleek user experiences.</p>
+      </div>
+
+      <!-- Card 2: Sarah Chen -->
+      <div class="card team-card">
+        <img
+          src="staff-2.jpg.jpg"
+          alt="Sarah Chen - Lead Developer"
+          class="staff-img"
+        />
+        <h3>Sarah Chen</h3>
+        <span class="tag">Lead Developer</span>
+        <p>Specializes in fast, responsive front-end engineering and clean code.</p>
+      </div>
+
+      <!-- Card 3: Michael Cohen -->
+      <div class="card team-card">
+        <img
+          src="staff-3.jpg.jpg"
+          alt="Michael Cohen - Project Strategist"
+          class="staff-img"
+        />
+        <h3>Michael Cohen</h3>
+        <span class="tag">Project Strategist</span>
+        <p>Keeps every project focused, on schedule, and aligned with client goals.</p>
+      </div>
+    </div>
+  </section>
+
+                     
+
+         <!-- Contact Section -->
+          <section id="contact" class="section">
+             <div class="section-header">
+                 <h2>Let's <span>Connect</span></h2>
+                 <p>Have an idea or project in mind? Drop a quick message below.</p>
+             </div>
+
+             <form class="contact-form">
+                 <input type="text" id="name" placeholder="Your Name" required />
+                 <input type="email" id="email" placeholder="Your Email" required />
+                 <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                 <button type="submit" class="btn btn-primary">Send Message</button>
+             </form>
+          </section>
+
+          
+
+           <!--Toast Notification-->
+           <div class="toast" id="toast">Message sent successfully!</div>
+
+              <script src="script.js"></script>
+        </body>
+        </html>
+        <div class="contact-links">
+  <a href="tel:+254768993166" class="contact-card" aria-label="Call 0768993166">
+    <span class="contact-icon" aria-hidden="true">
+      <!-- Phone Logo (SVG) -->
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+    </span>
+    <span class="contact-meta">
+      <strong>Phone 1</strong>
+      <span>+254768993166</span>
+    </span>
+  </a>
+
+  <a href="tel:+254745556088" class="contact-card" aria-label="Call 0745556088">
+    <span class="contact-icon" aria-hidden="true">
+      <!-- Phone Logo (SVG) -->
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+    </span>
+    <span class="contact-meta">
+      <strong>Phone 2</strong>
+      <span>+254745556088</span>
+    </span>
+  </a>
+
+  <a href="mailto:hello@noirgold.example" class="contact-card" aria-label="Send company email">
+    <span class="contact-icon" aria-hidden="true">
+      <!-- Email Logo (SVG) -->
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+      </svg>
+    </span>
+    <span class="contact-meta">
+      <strong>Email</strong>
+      <span>hello@noirgold.example</span>
+    </span>
+  </a>
+</div>
+<!-- Footer -->
+           <footer class="footer">
+              <p>&copy; 2026 NoirGold. All rights reserved / Marveen Made It.</p>
+           </footer>
